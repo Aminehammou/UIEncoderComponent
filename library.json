@@ -1,0 +1,38 @@
+{
+    "name": "UIEncoderComponent",
+    "version": "2.0.0",
+    "description": "Classe de base abstraite pour les composants UI contrôlés par un encodeur rotatif. Fournit la gestion du focus, le dirty flag, les événements encodeur (rotation, clic, appui long) et le rendu conditionnel via TFT_eSPI.",
+    "keywords": [
+        "ui",
+        "component",
+        "encoder",
+        "abstract",
+        "tft",
+        "embedded",
+        "widget",
+        "focus",
+        "rotary"
+    ],
+    "authors": [
+        {
+            "name": "HAMMOU Mohammed el Amine",
+            "email": "mohammed.el.amine.hammou@gmail.com"
+        }
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/hammouamineelamine/UIEncoderComponent"
+    },
+    "license": "MIT",
+    "frameworks": "arduino",
+    "platforms": "*",
+    "dependencies": [
+        {
+            "name": "TFT_eSPI",
+            "version": "^2.5.0"
+        }
+    ],
+    "build": {
+        "srcDir": "."
+    }
+}
